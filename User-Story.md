@@ -1,6 +1,8 @@
 Welcome to the Treetracker-android User Story wiki:
 
-This app is created for use in remote area's, where internet services and charging sources are scarce and often not available. 
+This app is created for use in remote area's, where internet services and charging sources are scarce and often not available.
+ 
+# Functional Criterion
 
 Basics: 
 * It must work offline
@@ -13,12 +15,14 @@ Issues:
 * Bright sunlight and hard to see screens
 * Extremely poor internet connections, uploads often stopped and restarted. 
 
-**User Story** 
+# User Story
+ 
 1. User walks around in the wilderness, spends 10 minutes digging a hole, plants a tree, takes the phone from pocket and takes a photo, puts the phone back in the pocket.
 2. User plants hundreds of trees and at the end of the day, the user walks around taking photos of all trees, often accidentally duplicating photos of trees that have already been located. 
 3. User updates and tends to trees sporadically taking photos of trees throughout the day. 
 
 **Target Users**
+
 _Primary Users:_ 
 * Organizations/Tree Planting Project Coordinators: Semi-savvy smartphone user that organizes tree planting and coordinates large numbers of planters. Needs verification for funds spent and needs to track who planted what tree where. This user will also have database access and want to create basic reports, (# of trees planted, species, etc.). This instance will often have multiple users attached to an organizational account.
 
