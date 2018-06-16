@@ -5,20 +5,22 @@ This app is created for use in remote area's, where internet services and chargi
 # Functional Criterion
 
 Basics: 
-* It must work offline
-* It should optimize battery life
-* It should be simple to use
-* It should primarily rely on devices GPS
+This App must:
+* Work offline
+* Optimize battery life
+* Be simple to use
+* Primarily rely on devices GPS
+* Deliver Quality Data 
 
-Issues:
-* High battery consumption
+Unique Challenges:
 * Bright sunlight and hard to see screens
 * Extremely poor internet connections, uploads often stopped and restarted. 
+* Primarily used in remote places where charging and reception are not available
 
-# User Story
+# User Storys
  
-1. User walks around in the wilderness, spends 10 minutes digging a hole, plants a tree, takes the phone from pocket and takes a photo, puts the phone back in the pocket.
-2. User plants hundreds of trees and at the end of the day, the user walks around taking photos of all trees, often accidentally duplicating photos of trees that have already been located. 
+1. User digs a hole, plants a tree, takes a photo with the tree tracker app, puts the phone in the pocket and repeats the process.
+2. User plants hundreds of trees. User returns to take photos of all trees, often accidentally duplicating photos of trees that have already been located. 
 3. User updates and tends to trees sporadically taking photos of trees throughout the day. 
 
 **Target Users**
@@ -35,4 +37,4 @@ A user will return to trees, tend to trees and 'updates' trees to receive the mo
 _Secondary User:_
 The typical connected smart-phone user in developed country planting trees and locating them with a geo-tagged photo. 
 
-They walk home, upload images over wifi and share their work on social media. This user probably won't think to go back and tend to or update their trees.
+They walk home, upload images over wifi and share their work on social media. This user probably won't think to go back and tend to or update their trees on a regular base.
