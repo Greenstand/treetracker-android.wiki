@@ -16,6 +16,9 @@ Unique Challenges:
 * Bright sunlight and hard to see screens
 * Extremely poor internet connections, uploads often stopped and restarted. 
 * Primarily used in remote places where charging and reception are not available
+* Primary users often illiterate (unable to read)
+* Multiple users on the same device, each paid via sperate "account"
+
 
 # User Storys
  
@@ -38,3 +41,4 @@ _Secondary User:_
 The typical connected smart-phone user in developed country planting trees and locating them with a geo-tagged photo. 
 
 They walk home, upload images over wifi and share their work on social media. This user probably won't think to go back and tend to or update their trees on a regular base.
+
