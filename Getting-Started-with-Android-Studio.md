@@ -58,7 +58,7 @@ We'll be showing you how to setup Android Studio, however, feel free to use what
 
 3. If the emulator **still** keeps crashing (and you have limited RAM), it helps to use [use HDD as RAM](https://stackoverflow.com/questions/47739661/android-studio-emulator-and-process-finished-with-exit-code-0). In fact, even if the emulator isn't crashing, this tactic may speed up the emulation.
 
-# Making a contribution
+# Making a Contribution
 
 
 
