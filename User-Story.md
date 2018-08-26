@@ -33,9 +33,10 @@ _Primary Users:_
 
 * Individual Planter Employment: Our target user base is often unable to read, and often not the owner of the phone. Computer access for this use is not an option. They want to plant trees and have a payment for their work delivered to their mobile phone account (based on name and phone number). In this case, a village coordinator holds the phone and loans it out to users. This coordinator will often be the one to help people sign-in and sign-out of the app. 
 
-These users will upload data by buying an internet bundle; when the data bundle is used up the upload will be paused.
-
-A user will return to trees, tend to trees and 'updates' trees to receive the monthly payment.  
+    Users return to trees, tend to trees and take 'update' images of trees to receive the monthly payment.    
+  
+    Users often upload data by buying an "internet bundle"; when the data bundle is used up the upload will be paused.
+     
 
 _Secondary User:_
 The typical connected smart-phone user in developed country planting trees and locating them with a geo-tagged photo. 
