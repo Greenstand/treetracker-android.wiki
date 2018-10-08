@@ -1,3 +1,8 @@
+# We have moved to Kotlin.. 
+
+Now you get to learn Kotlin Koans or IntelliJ IDEA
+https://kotlinlang.org/docs/tutorials/
+
 # Setting Up Android Studio
 
 We'll be showing you how to setup Android Studio, however, feel free to use whatever IDE you like. Eclipse offers Android Development support via plugins as well. 
@@ -59,6 +64,3 @@ We'll be showing you how to setup Android Studio, however, feel free to use what
 3. If the emulator **still** keeps crashing (and you have limited RAM), it helps to use [use HDD as RAM](https://stackoverflow.com/questions/47739661/android-studio-emulator-and-process-finished-with-exit-code-0). In fact, even if the emulator isn't crashing, this tactic may speed up the emulation.
 
 # Making a Contribution
-
-
-
