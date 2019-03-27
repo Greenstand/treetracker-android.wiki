@@ -22,4 +22,4 @@ We aim to establish who is actually responsible for the existence of a tree and 
 - Each tree record is tagged with a set of planter_identifications
 - If a user has already entered their details' ON THAT PARTICULAR PHONE, then they only enter their phone number and add a verification photograph. (If not recognized by the device skip, the user must re-enter other user credentials.)
 
-[USer Login Flow](https://github.com/Greenstand/treetracker-android/issues/178#issuecomment-467268480)
+[User Login Flow](https://github.com/Greenstand/treetracker-android/issues/178#issuecomment-467268480) [Under this issue](https://github.com/Greenstand/treetracker-android/issues/178)
