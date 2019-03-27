@@ -29,14 +29,25 @@ To establish who is actually responsible for the existence of a tree and reward 
 
 Notes: The 'does the user have an account' is not the right question though. It should be 'Is the user present on this device'
 
-### Method
-(Something may be incorrect here/needs clarification)  
+### Method (needs review)
 
-Developers can look in 'planter_details' for an existing record for that user identifier. (note that it's planter_details and not planter_identifications)
+Developers can look in 'planter_details' for an existing record for that user identifier. 
+
+Note: that it's planter_details and not planter_identifications
+
+Planter details = The planter must also register with their phone once per phone, these are the planter details.
+They are entered the first time a user enters details with a new device, or when a user enters information incorrectly and so accidently creates new planter details. This field corresponds to "user_table" in main db.
+
+Planter Identification = every time the user enters details into the phone. These are linked to the tree id in the "trees" table of the main db. 
+- there is an identification timeout, the planter must re-identify each time they time out (these are the planter_identifications)
+  
+There will be 1 record per planter in planter_details, but many in planter_identifications.   
  
-Why is checking in the planter_identifications is different from checking in the planter_details? 
+If less than 2 hours (from the last login time) user will be automatically logged in otherwise it will be open the login part. 
 
-The 'details' (used for planter_identification???) (name, etc) are captured only one time per user per device.
+
+Why is checking in the planter_identifications is different from checking in the planter_details? 
+The 'details' (used for planter_details) are captured only one time per user per device.
 
 We track device. Each phone has a registered planter. Each tree entry is connected to planters details. It is not clear if the planter can create a new entry in the "user" table by changing the entries during login. Or **if this table is locked to the original user of the app from that device. To be checked.**
 
