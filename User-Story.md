@@ -17,7 +17,7 @@ Unique Challenges:
 * Extremely poor internet connections, uploads often stopped and restarted. 
 * Primarily used in remote places where charging and reception are not available
 * Primary users often illiterate (unable to read)
-* Multiple users on the same device, each paid via sperate "account"
+* Multiple users on the same device, each paid via separate "account"
 
 
 # User Stories
