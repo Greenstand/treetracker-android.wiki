@@ -20,7 +20,7 @@ Unique Challenges:
 * Multiple users on the same device, each paid via sperate "account"
 
 
-# User Storys
+# User Stories
  
 1. User digs a hole, plants a tree, takes a photo with the tree tracker app, puts the phone in the pocket and repeats the process.
 2. User plants hundreds of trees. User returns to take photos of all trees, often accidentally duplicating photos of trees that have already been located. 
