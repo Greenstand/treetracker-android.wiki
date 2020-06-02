@@ -1,4 +1,4 @@
-[Home](.Home.md)
+[Home](https://github.com/Greenstand/treetracker-android/wiki/Home)
 
 [User Login](https://github.com/Greenstand/treetracker-android/wiki/User-Login-Logic)
 
