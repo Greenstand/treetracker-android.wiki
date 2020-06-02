@@ -5,6 +5,7 @@ The document gives a brief overview of the purpose, functionality of Treetracker
 It is divided into two sections:
 
 **1. Product Documentation:** Captures the intent and use cases for the Treetracker App.
+
 **2. Engineering Documentation:** Presents the implementation details of the features.
 
 ## Product Documentation
