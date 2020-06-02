@@ -1,6 +1,6 @@
 [Home](.Home.md)
 
-[User Login](./User-Login-Logic.md)
+[User Login](https://github.com/Greenstand/treetracker-android/wiki/User-Login-Logic)
 
 User-Story.md
 
