@@ -2,7 +2,7 @@
 
 [Overview](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#overview)
 
-[Intended Users]()
+[Intended Users](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#intended-users)
 
 [Device considerations and Constraint]()
 
