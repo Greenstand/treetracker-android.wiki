@@ -6,7 +6,7 @@ It is divided into two sections:
 
 **1. Product Documentation:** Captures the intent and use cases for the Treetracker App.
 
-**2. Engineering Documentation:** Presents the implementation details of the features.
+**2. Engineering Documentation:** Presents the design, data model and implementation details of the product features.
 
 ## Product Documentation
 
