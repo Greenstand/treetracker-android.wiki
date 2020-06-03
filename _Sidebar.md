@@ -4,7 +4,7 @@
 
 [Intended Users](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#intended-users)
 
-[Device considerations and Constraint]()
+[Application Considerations and Constraints]()
 
 [User login and Switching](https://github.com/Greenstand/treetracker-android/wiki/User-Login-Logic)
 
