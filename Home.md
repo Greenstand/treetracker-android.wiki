@@ -12,11 +12,12 @@ It is divided into two sections:
 
 This section has the following topics
 
-- Overview of the App
-- Intended users of the App
+- Overview
+- Intended users
 - Considerations and constraints
-- User login and switching
+- Planter Registration, Login and Identification
 - User stories
+- Planter activity verification and Payment
 
 ## Engineering Documentation
 For developer contributors, this section contains current design of the software components used in the application. Some of the implementation details presented are for the following features
