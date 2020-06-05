@@ -6,9 +6,9 @@
 
 [Intended Users](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#intended-users)
 
-  -[Primary Users](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#primary-users)
+   *[Primary Users](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#primary-users)
 
-  -[Secondary Users](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#secondary-user)
+   *[Secondary Users](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#secondary-user)
 
 [Considerations and Constraints](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#-considerations-and-constraints)
 
