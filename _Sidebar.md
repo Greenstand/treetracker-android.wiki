@@ -4,11 +4,13 @@
 
 [Intended Users](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#intended-users)
 
-[Application Considerations and Constraints]()
+[Considerations and Constraints]()
 
-[User login and Switching](https://github.com/Greenstand/treetracker-android/wiki/User-Login-Logic)
+[Planter Registration, Login and Identification]()
 
-[User Stories](User-Story.md)
+[User stories]()
+
+[Planter Activity Verification and Payments]()
 
 [Entities for Data storage]()
 
