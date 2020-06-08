@@ -2,6 +2,8 @@
 
 Treetracker App is a tool envisioned primarily to enable people under poverty living in rural parts of the world to have an economic opportunity where they get paid to plant, grow and maintain trees in the parts of the world they live. This addresses two issues at the same time, one is to tackle global climate change while addressing the economic needs of people in the improvished regions of the world.
 
+The application is meant to give the planter the ability to track the trees planted, its growth by taking pictures and uploading them to Greenstand along with planters details such as name and picture. Greenstand will process the information and identify the individual trees and the planter responsible for its growth and pay for their work. The user can see the data on the trees uploaded and payout made or pending to the planter using the application.
+
 ## <a name="Intended Users"/> Intended Users
 
 The intended users for the app fall under two categories - 1. Primary Users - organizations and planters living in the developing world and 2. Secondary Users - a smart phone user in the developed countries who want to participate in the tackling global climate change.
@@ -24,7 +26,7 @@ The typical connected smart-phone user in developed country planting trees and l
 
 Given the primary intended users are in developing countries most likely without a smart phone and using a shared device of an Organization or a Co-ordinator's device, several considerations and constraints are to be kept in mind in developing and maintaining the application. The application features, use cases are designed with assumptions of inexpensive devices, shared devices, lack of high bandwidth network, lack of email addresses, other considerations and constraints listed below.
 
-### App must:
+### App must
 
 * Work offline
 Internet connectivity shouldn't be assumed as the planter might be in a remote part of the world with no network.
@@ -42,7 +44,7 @@ To track a tree that is planted, accuracy of the tree location is important.
 * Deliver Quality Data
 Capturing the planter information such as his name, photo, phone number, planted tree images, tree locations are critical in analyzing, and crediting the planter for his work.
 
-### Unique Challenges:
+### Unique Challenges
 
 The following lists some additional considerations regarding the circumstances in using the application from the target users standpoint.
 
@@ -107,11 +109,13 @@ which is synced later to the server when network connection is made available.
 ### Planter Login and Identification
 
 Planter login and identification is similar to the registration flow except, if the planter has already used a specific device, the identifier is
-found on the device from the earlier registration and hence privacy policy and signup with Greenstand is skipped. The planter is prompted to 
-take a picture again.
+found on the device from the earlier registration and hence privacy policy and signup with Greenstand steps are skipped. The planter is prompted to
+take a picture again. Taking a picture is always done for both registration on a new device as well as for each check-in. This is required for
+verification of the planter identity as the user might do tree growth tracking activity from multiple devices and the pictures are vital to mitigate
+planter users being exploited for their work.
 
-This login and identification process creates a check-in log with his identifier and photo. Any tree planting or tracking activity is associated
-with this check-in which are uploaded to the Greenstand servers when the device owner syncs the data on network availability.
+Thus login and identification process creates a check-in log with his identifier and photo each time. Any tree planting or tracking activity is
+associated with this check-in which are uploaded to the Greenstand servers when the device owner syncs the data on network availability.
 
 The key things to note about Planter login and identification are
 
@@ -123,10 +127,92 @@ The key things to note about Planter login and identification are
 
 * prompt the user to login on the device every two hours to ensure correct tagging of tree tracking activities on the device.
 
-## <a name="Planter Activity Verification and Payments"/> Planter Activity Verification and Payments
+## <a name="Planter Activity Verification and Payout Data"/> Planter Activity Verification and Payout Data
 
 ### Planter Activity Verification
 
 The capability to verify the accuracy of the data obtained from one or more devices regarding who is to be paid for the growth of
 a tree relies on the fact that data regarding the individual's trees location, associated tracking activities with picture of the planter
-and planter's identifier is available to Greenstand for offline analysis.
+and planter's identifier is available to Greenstand for offline analysis when the data is synced on network availability. 
+
+### Payout Data
+
+When the planter logs in a device, the payout information for the tree growth tracking is presented in the Tree data section with the
+following information (this feature is evolving and what is documented here may be little different from what is seen in current
+release version of the application)
+
+1. Number of trees uploaded
+2. Number of trees approved
+3. Payment pending and
+4. Payment made so far
+
+Note: The actual payment process to the planter or the Organization co-ordinating the planting activities are not done via the Treetracker
+app.
+
+## <a name="Use cases"/> Use Cases
+
+This section documents all the use cases and the desired functionality built or to be built/modified in the Treetracker application.
+Each use case has its user experience design, flow and any constraints documented in their own page, click on the link for more details.
+
+Note: Please document the UX, flow, functionality and any constraints in a  seperate wiki page and link them here. Also, for new features
+don't add the link to this document until it has been implemented. For modification of existing features, propose the changes for the use
+case in a new page and replace the referred link here when the feature gets implemented.
+
+### [Registration]()
+
+This is the first step where the planter user enters the name, phone number or email address, picture of the user and signs up with Greenstand
+to use the treetracker application.
+
+### [Planter checkin]()
+
+Any time a planter desires to take a picture of tree planting or tree growth tracking activities for uploading to greenstand later, he/she/they
+logs in to the application. This login process is akin to a check-in process and all activities are tagged with this check-in details. The check-in details
+include, the planter identifier and planter's picture.
+
+### [Landing page on successful Login]()
+
+On successful login, the planter should be taken to a Map of his current location given the device supports GPS location.  The map shows the locations
+of all the trees planted by the user using the device. The use will be able to navigate to the following sections of the application from this home page
+
+1. "Add Tree" button which when pressed would trigger the [Planting and tracking a tree](./Planting-and-tracking-a-tree) use case
+
+2. "Red arrow mark" fab button (floating action button) that takes user to the tree and payout data screen
+
+3. "Tree Data" from the action bar menu which takes the user to see tree and payout data screen
+
+4. "About" from the action bar menu takes to the "About Greenstand" screen
+
+5. "Change User" from the action bar menu which logs out the current user and prompts login screen for a new user
+
+If the GPS location permission is not enabled the user on login is taken to the map that shows the continent of Africa and the user is not given
+the ability to add a tree or to take any other action.
+
+### [Planting and tracking a tree]()
+
+The simplest use case is when a planter digs a hole, plants a tree, takes a photo with the treetracker app, puts the phone in the pocket and repeats
+the process.
+
+### [Planting several hundreds trees]()
+
+This use case is where a large group of planters are involved in planting trees. Capturing the pictures is done at the end or sporadically. Accidental
+duplication of photos of trees already located could happen in this scenario. GPS data, images of the plants may help in detecting these instances of
+duplication, but is not a concern for the Application though Greenstand verification process would care for it. Any methods or design of the application
+that would help mitigate this is desirable. For e.g. (currently not implemented or under consideration), we could calculate the location of an individual
+tree based on the device's location and its orientation and estimating the distance between the device and the tree from the camera image.
+
+### [Tracking growth of the trees]()
+
+To track the growth of the planted trees, users would at regular intervals take the picture of the growing trees and upload it to Greenstand. This usecase
+is similar to the other planting usecases and may not differ in any specific functionality of the app and is given for completeness of the listed use cases.
+
+### [Capturing Planter's picture]()
+
+While registering or checking in it is vital to capture the planter's face as clearly as possible to help ascribe the tree planting and growth tracking
+activities. There aren't any checks within the app at this point to ensure a clear image is taken prior to letting the user login.
+
+### [Syncing Planter and Tree data]()
+
+User is given the ability to upload all the planter data and the tree data stored in the device to the Greenstand servers. If the device is shared between
+multiple planters all of the planter information is uploaded along with all the tree images associated with the planters.  In addition, the payout data is
+downloaded and stored on the device. If the upload process is interuppted due to network issues, the upload process resumes from where it left on network
+availability.

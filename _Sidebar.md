@@ -14,9 +14,11 @@
 
 [Planter Registration, Login and Identification](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#-planter-registration-login-and-identification)
 
+[Planter Activity Verification and Payments]()
+
 [User stories]()
 
-[Planter Activity Verification and Payments]()
+[Engineering Documentation]()
 
 [Entities for Data storage]()
 
