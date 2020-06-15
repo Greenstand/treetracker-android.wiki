@@ -31,8 +31,8 @@ This section has the following topics
 ## Engineering Documentation
 For developer contributors, this section contains current design of the software components used in the application. Some of the implementation details presented are for the following features
 
+- [Data and Entity model used for storing data](https://github.com/Greenstand/treetracker-android/wiki/Engineering-Documentation#data-and-entity-model)
 - Planter login and switching between planters
 - Navigation flows
 - Tree capture and associated flows
 - Syncing of planter info and tree's planted
-- Entities used for storing data
