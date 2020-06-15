@@ -18,8 +18,8 @@
 
 [User stories](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#-use-cases)
 
-[Engineering Documentation]()
+[Engineering Documentation](https://github.com/Greenstand/treetracker-android/wiki/Engineering-Documentation)
 
-[Entities for Data storage]()
+[Data and Entity model](https://github.com/Greenstand/treetracker-android/wiki/Engineering-Documentation#data-and-entity-model)
 
 Next-Gen-Advanced-App.md
