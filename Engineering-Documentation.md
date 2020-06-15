@@ -18,7 +18,7 @@ the list of these entities with brief description.
 The following diagram gives an overview of the entities and their relationship 
 with each other.
 
-<img src="images/entity-relationship-diagram.jpg">
+<img src="entity-relationship-diagram.jpg">
 ![er](../../blob/master/images/entity-relationship-diagram.jpg)
 
 ### Entity data definition
