@@ -24,9 +24,9 @@ This section has the following topics
 
 [Planter Registration, Login and Identification](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#-planter-registration-login-and-identification)
 
-[User stories]()
-
 [Planter activity verification and Payout Data]()
+
+[User stories]()
 
 ## Engineering Documentation
 For developer contributors, this section contains current design of the software components used in the application. Some of the implementation details presented are for the following features

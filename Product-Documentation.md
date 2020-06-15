@@ -169,6 +169,13 @@ Any time a planter desires to take a picture of tree planting or tree growth tra
 logs in to the application. This login process is akin to a check-in process and all activities are tagged with this check-in details. The check-in details
 include, the planter identifier and planter's picture.
 
+### [Planter login switching]()
+
+In cases where the device is shared, a different planter can be logged in by switching the login. This step is a simple one where the planter needing
+to check-in can switch the user currently checked in by clicking on switch user menu action in the Action bar. This takes the user to the login screen
+where inputs such as planter identifier can be entered (email or phone number) and subsequently the camera screen to take the self image to complete
+the check-in process.
+
 ### [Landing page on successful Login]()
 
 On successful login, the planter should be taken to a Map of his current location given the device supports GPS location.  The map shows the locations
@@ -205,10 +212,15 @@ tree based on the device's location and its orientation and estimating the dista
 To track the growth of the planted trees, users would at regular intervals take the picture of the growing trees and upload it to Greenstand. This usecase
 is similar to the other planting usecases and may not differ in any specific functionality of the app and is given for completeness of the listed use cases.
 
+### [Capturing tree height when tracking tree growth]()
+
+A optional feature of the app to track the height of the tree is presented if the feature is turned on. This feature takes the user after taking a picture of an individual tree being tracked to a screen with a vertical bar containing 5 different colors sections. Tapping on these section sets a color coded height value  of the tree being captured. The colors used are `green`, `purple`, `yellow`, `blue` and `orange`.
+More information on the color codes like what it means a plant is set to color code of green versus orange needs to be explained and documented further.
+
 ### [Capturing Planter's picture]()
 
 While registering or checking in it is vital to capture the planter's face as clearly as possible to help ascribe the tree planting and growth tracking
-activities. There aren't any checks within the app at this point to ensure a clear image is taken prior to letting the user login.
+activities. There aren't any checks within the app at this point to ensure a clear image is taken prior to letting the user login. This is the section where any details about capturing the planter's picture can be specified and elaborated.
 
 ### [Syncing Planter and Tree data]()
 
