@@ -8,6 +8,8 @@ It is divided into two sections:
 
 **2. Engineering Documentation:** Presents the design, data model and implementation details of the product features.
 
+**3. Release Documentation:** History and details of app releases.
+
 ## [Product Documentation](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation)
 
 This section has the following topics
@@ -36,3 +38,13 @@ For developer contributors, this section contains current design of the software
 - Navigation flows
 - Tree capture and associated flows
 - Syncing of planter info and tree's planted
+
+## [Release Documentation](https://github.com/Greenstand/treetracker-android/wiki/Releases)
+
+For developers and others involved in releasing the app, this sections provides information on the following:
+
+- App version
+- App release date
+- Features/Fixes in a release
+- Blockers of the current WIP build
+- Status of current WIP build
