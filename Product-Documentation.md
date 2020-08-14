@@ -214,8 +214,7 @@ is similar to the other planting usecases and may not differ in any specific fun
 
 ### [Capturing tree height when tracking tree growth]()
 
-A optional feature of the app to track the height of the tree is presented if the feature is turned on. This feature takes the user after taking a picture of an individual tree being tracked to a screen with a vertical bar containing 5 different colors sections. Tapping on these section sets a color coded height value  of the tree being captured. The colors used are `green`, `purple`, `yellow`, `blue` and `orange`.
-More information on the color codes like what it means a plant is set to color code of green versus orange needs to be explained and documented further.
+A optional feature of the app to track the height of the tree is presented if the feature is turned on. This feature takes the user to a screen after taking a picture of an individual tree being tracked that has a vertical bar containing 5 different colors sections. Tapping on these section sets a color coded height value  of the tree being captured. The colors used are `green`, `purple`, `yellow`, `blue` and `orange`. Each section of the bar (different colors) each represent 50 cms (half meter) to capture the height metric of the tree.
 
 ### [Capturing Planter's picture]()
 
