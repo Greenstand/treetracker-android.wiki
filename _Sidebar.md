@@ -18,7 +18,7 @@
 
 [User stories](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#-use-cases)
 
-<a href="https://github.com/Greenstand/Development-Overview/wiki/Android-v1.4-GPS-location-data-collection" target="_blank">Location Capture</a>
+[Location Capture](https://github.com/Greenstand/Development-Overview/wiki/Android-v1.4-GPS-location-data-collection)
 
 [Engineering Documentation](https://github.com/Greenstand/treetracker-android/wiki/Engineering-Documentation)
 
