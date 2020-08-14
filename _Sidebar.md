@@ -18,6 +18,8 @@
 
 [User stories](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation#-use-cases)
 
+[Location Capture](https://github.com/Greenstand/Development-Overview/wiki/Android-v1.4-GPS-location-data-collection)
+
 [Engineering Documentation](https://github.com/Greenstand/treetracker-android/wiki/Engineering-Documentation)
 
 [Data and Entity model](https://github.com/Greenstand/treetracker-android/wiki/Engineering-Documentation#data-and-entity-model)
