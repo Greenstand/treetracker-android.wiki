@@ -12,3 +12,10 @@ User A sets the app language to Swahili while user B sets the app language to En
 `val myKey = UserPrefKey("myKey")`
 You'll notice that we don't have to worry about the current user or their ID, the system will add that for us later on. 
 
+### SESSION PrefKey
+This is a unique Prefkey. Anything that depends on session to make its path will be deleted when the user logs out (session ends)
+- `val key = PrefKeys.SESSION + PrefKey("MyKey") // Will be deleted on user logout`
+- `val userKey = PrefKeys.SESSION + UserPrefKey("MyUserKey") // Will be deleted on user logout`
+- `val genericKey = PrefKeys.ROOT + UserPrefKey("GenericKey") // Will NOT be deleted on user logout`
+- `val genericKey = PrefKeys.SYSTEM_SETTINGS + PrefKey("GenericKey") // Will NOT be deleted on user logout`
+
