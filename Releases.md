@@ -1,6 +1,5 @@
-# 1.3.0
-### Status
-Beta
+# 1.3.0 
+### Status: Current Store Build
 ### Bugs
 1. None
 ### Blockers
@@ -14,7 +13,7 @@ Beta
 ***
 
 # 1.2.7 (2/26/2020)
-### Status: Current Store Build
+### Status: Old
 ### Changes
 * More stable image capture
 * Focus warning UI
