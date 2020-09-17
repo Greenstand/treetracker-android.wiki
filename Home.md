@@ -38,7 +38,7 @@ For developer contributors, this section contains current design of the software
 - Navigation flows
 - Tree capture and associated flows
 - Syncing of planter info and tree's planted
-- [Preferences](https://github.com/Greenstand/treetracker-android/wiki/Preferences-&-PrefKeys) (SharedPreferences)
+- Saving Key-Values (https://github.com/Greenstand/treetracker-android/wiki/Preferences-&-PrefKeys)
 
 ## [Release Documentation](https://github.com/Greenstand/treetracker-android/wiki/Releases)
 
