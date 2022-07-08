@@ -14,7 +14,7 @@ If the device if offline when this happens, then assets that must be downloaded 
 
 This org link should work offline outside of the need to download assets. This means that all information must be encoded into the link itself. The app will parse the link, extracting pre-made customization options. For instance, the link can tell the app to include a tree height capture screen. This screen will already be in the app, the link will simply tell the app to enable it. The link will also dictate the tree capture flow.
 
- 
+For the UI of this feature, the org input screen will be removed and replaced with a org selection screen (much like the language selection screen). This screen will provide the different orgs that you can select. (after they are added by clicking on an external link). A user cannot add an org manually, it can only be done via links. To access this org selection screen a button will be added to the dashboard on the top left corner. It will be in the same style as the language button, but will take the user to the org screen.
 
 
 ## Problem Statement
