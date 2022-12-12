@@ -38,7 +38,7 @@ For developer contributors, this section contains current design of the software
 - [Environment Setup](https://github.com/Greenstand/treetracker-android/wiki/Environment-Setup)
 - [Data and Entity model used for storing data](https://github.com/Greenstand/treetracker-android/wiki/Engineering-Documentation#data-and-entity-model)
 - Planter login and switching between planters
-- Navigation flows
+- [Navigation flows](https://github.com/Greenstand/treetracker-android/wiki/Navigation-Flows)
 - Tree capture and associated flows
 - Syncing of planter info and tree's planted
 - [Saving Key-Values](https://github.com/Greenstand/treetracker-android/wiki/Preferences-&-PrefKeys)
