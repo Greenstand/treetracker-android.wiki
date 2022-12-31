@@ -89,14 +89,14 @@ Planter login and identification begins with user registering himself on a devic
 
 The registration process requires planter to
 
-1. enter a phone number or email address (Device owner most likely will use the device's phone number or the secondary user in a
+1. Accept the privacy policy
+
+2. enter a phone number or email address (Device owner most likely will use the device's phone number or the secondary user in a
 developed country would likely use the email rather than the phone number).
 
-2. Enter their first and last name
+3. Enter their first and last name
 
-3. Optional Organization name
-
-4. Signup with Greenstand by accepting the privacy policy
+4. Optional Organization name
 
 5. Capture a picture (selfie) of themselves
 
