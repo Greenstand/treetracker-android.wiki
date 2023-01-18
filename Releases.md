@@ -1,5 +1,17 @@
-# 1.3.0 
+# 2.0.0 (3/15/2022)
 ### Status: Current Store Build
+### Bugs
+1. None
+### Blockers
+1. None
+### Changes
+* Complete UI overhaul using Jetpack Compose
+* Increase upload speed
+* Added Messages functionality
+***
+
+# 1.3.0 (Data Unknown)
+### Status: Old
 ### Bugs
 1. None
 ### Blockers
