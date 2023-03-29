@@ -2,13 +2,15 @@ Welcome to the treetracker-android wiki!
 
 The document gives a brief overview of the purpose, functionality of Treetracker Android app and its current software implementation details.
 
-It is divided into two sections:
+It is divided into sections:
 
 **1. Product Documentation:** Captures the intent and use cases for the Treetracker App.
 
 **2. Engineering Documentation:** Presents the design, data model and implementation details of the product features.
 
 **3. Release Documentation:** History and details of app releases.
+
+**4. App Testing instructions**
 
 ## [Product Documentation](https://github.com/Greenstand/treetracker-android/wiki/Product-Documentation)
 
@@ -52,3 +54,5 @@ For developers and others involved in releasing the app, this sections provides 
 - Features/Fixes in a release
 - Blockers of the current WIP build
 - Status of current WIP build
+
+## [App testing instructions:](https://github.com/Greenstand/treetracker-android/wiki/Treetracker-App-Testing-Instructions)
