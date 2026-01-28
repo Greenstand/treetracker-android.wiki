@@ -1,42 +1,75 @@
 ## <a name="Overview"/> Overview
 
-Treetracker App is a tool envisioned primarily to enable people under poverty living in rural parts of the world to have an economic opportunity where they get paid to plant, grow and maintain trees in the parts of the world they live. This addresses two issues at the same time, one is to tackle global climate change while addressing the economic needs of people in the improvished regions of the world.
+Greenstand's Treetracker App is a mobile tool aims to mitigate climate change and address issues of poverty by creating economic opportunity in planting, growing and maintaining trees. 
 
-The application is meant to give the planter the ability to track the trees planted, its growth by taking pictures and uploading them to Greenstand along with planters details such as name and picture. Greenstand will process the information and identify the individual trees and the planter responsible for its growth and pay for their work. The user can see the data on the trees uploaded and payout made or pending to the planter using the application.
+The application is being developed to enable tracking tree growth by taking pictures to "capture" the environmental state. These "Captures are upload to the Greenstand system where the environmental and social impact associated with each capture can be analyzed, calculated, and traded as a digital token. 
 
+## <a name="Intended Use Cases"/>
+
+The model provides transparency for planting organizations and enables claims for "impact" and claims for impact ownership for trees as they grow. It is used by organizations paying people to grow and used by individual. The Tree Tacker provides visual verification that enables a higher trust. Most users use this data to raise funds for their work.
+
+Ultimate goal is for users to earn incomes by tending to trees and collecting more captures to receive the monthly payment.
+  
+
+Users 
 ## <a name="Intended Users"/> Intended Users
 
-The intended users for the app fall under two categories - 1. Primary Users - organizations and planters living in the developing world and 2. Secondary Users - a smart phone user in the developed countries who want to participate in the tackling global climate change.
-
-### Primary Users
-
-* Organizations/Tree Planting Project Coordinators: Semi-savvy smartphone user that organizes tree planting and coordinates large numbers of planters. Needs verification for funds spent and needs to track who planted what tree where. This user will also have database access and want to create basic reports, (# of trees planted, species, etc.). This instance will often have multiple users attached to an organizational account. Their access goes beyond the Android Treetracker Application and have further access to services provided by Greenstand.
-
-* Individual Planter: Our target user base is often unable to read, and often not the owner of the phone. Computer access for this use is not an option. They want to plant trees and have a payment for their work delivered to their mobile phone account (based on name and phone number). In this case, a village coordinator holds the phone and loans it out to planters. This coordinator will often be the one to help people sign-in and sign-out of the app.
-
-    Users return to trees, tend to trees and take 'update' images of trees to receive the monthly payment.
-  
+Greenstand app has been utilized in 56 countries, it is global. The target users are those living near or close to the extreme poverty line.    
     Users often upload data by buying an "internet bundle"; when the data bundle is used up the upload will be paused.
 
-### Secondary User
+There are three groups of target users. 
 
-The typical connected smart-phone user in developed country planting trees and locating them with a geo-tagged photo. They walk home, upload images over wifi and share their work on social media. This user probably won't think to go back and tend to or update their trees on a regular base.
+#### 1. Organizational Trackers, or any entity coordinating large numbers of planters and trees.
+
+This instance will often have multiple users attached to an organizational account, which is used for verification and planter management. 
+These users work directly for organizations and tend to only track for that organization. Organizations typically want all "their users" data to flow directly to them. (Note: Organizational managers tend to interact with the cloud based tools, not the mobile app)
+Hallmarks of these users are: 
+- Generally supervised and interact with the organization
+- Semi-savvy smartphone users
+- Often tracking thousands of trees in a day.  
+- Their trees are sent directly to the Organizational level admin panel. 
+
+#### 2. Village Coordinators or Independent Trackers. These are individuals who are entering the global restoration economy. They may or may not be directly responsible for the impact they help track. 
+These users can act as data collectors, supporting individual growers with registering and tracking. They are generally always looking for a way to sell their tree captures.
+
+This Group tends to
+- Use What's app as the primary source of communications 
+- Have a compatible smart phone
+- Have access to Youtube, etc.
+- Be able to access the internet for uploading, signing in etc.
+- May have limited access to a computer
+
+#### 3. Individual growers
+These tend not to have a cell phone. But are the primary implementors on the ground. T
+They tend to: 
+- Do not own a compatible smart phone. 
+- Do not use Email 
+- Disenfranchised populations, woman and indigenous peoples.
+- Be completely offline 
+- Be illiterate and unable to read or write. 
+- No access to formal education
+- No access to banking systems
+- No access to a formal identity 
+- Tend to have a phone number, via a sim card, but have limited access to a phone. 
 
 ## <a name="Consideration and Constraints"/> Considerations and constraints
 
-Given the primary intended users are in developing countries most likely without a smart phone and using a shared device of an Organization or a Co-ordinator's device, several considerations and constraints are to be kept in mind in developing and maintaining the application. The application features, use cases are designed with assumptions of inexpensive devices, shared devices, lack of high bandwidth network, lack of email addresses, other considerations and constraints listed below.
+Given the primary intended users are in developing countries most likely with a lot quality smart phone. The application features, use cases are designed with assumptions of inexpensive devices, lack of high bandwidth network, lack of email addresses, other considerations and constraints listed below.
 
 ### App must
 
 * Work offline
-Internet connectivity shouldn't be assumed as the planter might be in a remote part of the world with no network.
+With the exception of first time login, and uploading data, internet connectivity must not be required to use the app. It must be assumed that the planter is in a remote part of the world with no network.
 
 * Optimize battery life
-Charging phone in a remote region is more than likely a challenge. Application features, design, implementation and maintainence should be keep this mind always and
-avoid draining the battery life.
+Charging phone in a remote region is often a challenge. Application features, design, implementation and maintenance should be keep this mind. High power consumption tasks, computing, and GPS searching should be kept to absolute minimum required to avoid draining the battery life.
 
 * Be simple to use
 Keeping the user interface/flows simple is paramount given the target users are probably not tech-savvy and neither would spend too much time on the device while doing planting activities.
+
+
+* Be available in a local translation
+Users are all over the world.
 
 * Primarily rely on devices GPS
 To track a tree that is planted, accuracy of the tree location is important.
@@ -52,13 +85,13 @@ The following lists some additional considerations regarding the circumstances i
 * Extremely poor internet connections, uploads often stopped and restarted.
 * Primarily used in remote places where charging and reception are not available
 * Primary users (planters) often illiterate (unable to read)
-* Multiple users (planters) on the same device, each paid via separate "account"
+* Multiple Growers (planters) registered via phone number
 
 ## <a name="Planter Registration, Login and Identification"/> Planter Registration, Login and Identification
 
-The inteded primary user most likely are illiterate, with no internet and email address. Given this, the usual concept of
-authentication and login to an account with server authentication is not feasible for the Treetracker App. But it is still vital to
-identify and verify the planter responsible for the growth of individual trees and pay for his work.
+The "Village Coordinator" user most likely dose not have an email address. 
+
+The Growers tend to have a phone number which can be used for Planter Registration. But it is vital to identify and verify the planter responsible for the growth of individual trees and pay for his work.
 
 In scenarios where a co-ordinator of an organization is the only one with a device, multiple planters share
 the device to log their work of planting the tree and tracking the growth of the tree. Also, a planter might use
