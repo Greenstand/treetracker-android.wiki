@@ -1,21 +1,20 @@
 ## <a name="Overview"/> Overview
 
-Greenstand's Treetracker App is a mobile tool aims to mitigate climate change and address issues of poverty by creating economic opportunity in planting, growing and maintaining trees. 
+Greenstand's Treetracker mobile App aims to mitigate climate change and address issues of poverty by creating economic opportunity in planting, growing and maintaining trees. 
 
-The application is being developed to enable tracking tree growth by taking pictures to "capture" the environmental state. These "Captures are upload to the Greenstand system where the environmental and social impact associated with each capture can be analyzed, calculated, and traded as a digital token. 
+The application is being developed to enable tracking tree growth by taking pictures to "capture" the environmental state. These "Captures are uploaded to the Greenstand system where its associated environmental and social impact can be analyzed, calculated, and traded as a digital token. 
+
+As of Jan 2026, the Tree Tracker App has registered 8 million Captures from 56 different countries and help the creation of thousands of jobs.
 
 ## <a name="Intended Use Cases"/>
 
-The model provides transparency for planting organizations and enables claims for "impact" and claims for impact ownership for trees as they grow. It is used by organizations paying people to grow and used by individual. The Tree Tacker provides visual verification that enables a higher trust. Most users use this data to raise funds for their work.
+The model provides transparency for growers (individuals and organizational) by enabling claims for "impact" and "impact ownership" claims for trees as they grow. It is used by organizations paying people to grow and used by individual. The Tree Tacker provides visual verification that enables a higher trust. Most users use this data to raise funds for their work.
 
 Ultimate goal is for users to earn incomes by tending to trees and collecting more captures to receive the monthly payment.
   
-
-Users 
 ## <a name="Intended Users"/> Intended Users
 
-Greenstand app has been utilized in 56 countries, it is global. The target users are those living near or close to the extreme poverty line.    
-    Users often upload data by buying an "internet bundle"; when the data bundle is used up the upload will be paused.
+The target users are those living near or close to the extreme poverty line in equatorial regions of the global south.  
 
 There are three groups of target users. 
 
@@ -61,6 +60,9 @@ Given the primary intended users are in developing countries most likely with a 
 * Work offline
 With the exception of first time login, and uploading data, internet connectivity must not be required to use the app. It must be assumed that the Grower is in a remote part of the world with no network.
 
+* Upload in edge and undependable networks
+Images by nature require a lot of data to upload. Uploading data is often interrupted due to network issues or users data bundles running out (Users often buy small "internet bundle") 
+
 * Optimize battery life
 Charging phone in a remote region is often a challenge. Application features, design, implementation and maintenance should be keep this mind. High power consumption tasks, computing, and GPS searching should be kept to absolute minimum required to avoid draining the battery life.
 
@@ -93,15 +95,15 @@ verification of tree growth.
 
 The "Village Coordinator" user most likely dose not have an email address. 
 
-The Growers tend to have a phone number which can be used for Grower Registration. But it is vital to identify and verify the Grower responsible for the growth of individual trees and pay for his work.
+The Growers tend to have a phone number which can be used for Grower Registration. Verifying identify of the Grower responsible for the growth of individual trees is required for payment verification.
 
 Key points relevant for Tracker Login and Identification:
 
 * Trackers generally don't have access to email.
 
-* Trackers most commonly use Whatsapp for communications.
+* Trackers most commonly use WhatsApp for communications.
 
-* Trackers tend to enter wrong details when creating accounts, wrong phone number, no country code, etc, due factor authentication is recommend for account creation.
+* Trackers tend to enter wrong details when creating accounts, wrong phone number, no country code, etc., due factor authentication is recommend for account creation.
 
 ### Grower Registration
 
