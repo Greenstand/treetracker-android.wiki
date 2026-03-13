@@ -15,15 +15,26 @@ Use Firebase App Distribution to download Tree Tracker(test).
 
 8. Sync data
 
-9. Confirm data reaches the cloud by
-- checking that the images should appear on the map at test.treetracker.org
-- logging into the Tree Tracker Admin URL, https://test-admin.treetracker.org
+9. Confirm data reaches the cloud by checking that the images appear on the Test Webmap and in the Admin Panel. 
 
-   - username: admin
+**Test Environment**
 
-   - password: ZwovDoOxCo
+    Test Webmap URL: [test.treetracker.org](test.treetracker.org)
+
+    Test Admin URL, [https://test-admin.treetracker.org](https://test-admin.treetracker.org)
+      - username: admin
+      - password: ZwovDoOxCo
+
+**Dev Environment** 
+
+    Dev Webmap URL: [dev.treetracker.org](dev.treetracker.org)
+
+    Dev Admin URL: [https://dev-admin.treetracker.org](https://dev-admin.treetracker.org)
+      - username : test-dev
+      - password: 5Z5971uQXV
 
 8. You can submit any defects/suggestions here under the Issues tab.
+
 https://github.com/Greenstand/treetracker-android
 
 9. If all checks ok, please report to the Android Team
