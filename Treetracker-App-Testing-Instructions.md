@@ -19,19 +19,23 @@ Use Firebase App Distribution to download Tree Tracker(test).
 
 **Test Environment**
 
-    Test Webmap URL: [test.treetracker.org](test.treetracker.org)
+   * Test Webmap URL: [test.treetracker.org](test.treetracker.org)
 
-    Test Admin URL, [https://test-admin.treetracker.org](https://test-admin.treetracker.org)
-      - username: admin
-      - password: ZwovDoOxCo
+   * Test Admin URL, [https://test-admin.treetracker.org](https://test-admin.treetracker.org)
+        
+         - username: admin
+         - password: ZwovDoOxCo
 
-**Dev Environment** 
+**Dev Environment**
 
-    Dev Webmap URL: [dev.treetracker.org](dev.treetracker.org)
+  *  Dev Webmap URL: [dev.treetracker.org](dev.treetracker.org)
 
-    Dev Admin URL: [https://dev-admin.treetracker.org](https://dev-admin.treetracker.org)
-      - username : test-dev
-      - password: 5Z5971uQXV
+*    Dev Admin URL: [https://dev-admin.treetracker.org](https://dev-admin.treetracker.org)
+        
+         - username : test-dev
+         - password: 5Z5971uQXV
+**Production Environment** 
+ * Treetracker.org
 
 8. The latest app apk can be found here: https://play.google.com/apps/internaltest/4697885988559560628
 
