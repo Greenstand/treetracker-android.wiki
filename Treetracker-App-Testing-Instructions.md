@@ -33,8 +33,11 @@ Use Firebase App Distribution to download Tree Tracker(test).
       - username : test-dev
       - password: 5Z5971uQXV
 
-8. You can submit any defects/suggestions here under the Issues tab.
+8. The latest app apk can be found here: https://play.google.com/apps/internaltest/4697885988559560628
+
+9. All tickets requiring testing can be found here: https://github.com/orgs/Greenstand/projects/109
+
+10. Submit feedback, passing tests, defects, suggestions etc, directly on each issues.
 
 https://github.com/Greenstand/treetracker-android
 
-9. If all checks ok, please report to the Android Team
