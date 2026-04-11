@@ -37,7 +37,11 @@ Use Firebase App Distribution to download Tree Tracker(test).
 
 9. All tickets requiring testing can be found here: https://github.com/orgs/Greenstand/projects/109
 
-10. Submit feedback, passing tests, defects, suggestions etc, directly on each issues.
+10. Submit feedback on the issue by referencing: 
+- the version and the build number
+- any tests passed
+- any defects
+- any suggestions etc.
 
 https://github.com/Greenstand/treetracker-android
 
